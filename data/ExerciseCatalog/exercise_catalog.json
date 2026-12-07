@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "dataset": "MobiPhysio",
+    "dataverse_doi": "10.7910/DVN/XSI0QN",
+    "paper_doi": "10.1016/j.dib.2026.112635",
+    "paper_url": "https://doi.org/10.1016/j.dib.2026.112635",
+    "dataverse_url": "https://doi.org/10.7910/DVN/XSI0QN",
+    "notes": [
+      "The MobiPhysio paper lists nine active range-of-motion exercise classes and associates them with problem types.",
+      "Activity limitation links in this catalog are functional search tags inferred from the named movement; the paper does not validate these tags as individual indications or prove treatment efficacy.",
+      "Use this index for retrieval and clinician review. It is not a prescription, diagnosis, contraindication check, or patient-specific recommendation.",
+      "The local Senior Design Data folder contains REHAB24-6 motion files, not the MobiPhysio source package. This catalog follows published MobiPhysio metadata and should be reconciled against the downloaded Dataverse README and assessment-score CSV when available."
+    ]
+  },
+  "exercises": [
+    {
+      "id": "E01",
+      "name": "Shoulder abduction",
+      "source_label": "Abduction",
+      "body_regions": [
+        "shoulder"
+      ],
+      "joint_movements": [
+        "shoulder abduction"
+      ],
+      "activity_limitation_targets": [
+        "reaching out to the side",
+        "reaching overhead"
+      ],
+      "source_problem_types": [
+        "frozen shoulder"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups this exercise under frozen shoulder."
+    },
+    {
+      "id": "E02",
+      "name": "Shoulder adduction",
+      "source_label": "Adduction",
+      "body_regions": [
+        "shoulder"
+      ],
+      "joint_movements": [
+        "shoulder adduction"
+      ],
+      "activity_limitation_targets": [
+        "bringing the arm toward the body",
+        "reaching across the torso"
+      ],
+      "source_problem_types": [
+        "frozen shoulder"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups this exercise under frozen shoulder."
+    },
+    {
+      "id": "E03",
+      "name": "Shoulder lateral rotation",
+      "source_label": "Lateral Rotation",
+      "body_regions": [
+        "shoulder"
+      ],
+      "joint_movements": [
+        "shoulder external rotation"
+      ],
+      "activity_limitation_targets": [
+        "rotating the arm outward",
+        "positioning the hand for dressing or grooming"
+      ],
+      "source_problem_types": [
+        "frozen shoulder"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups this exercise under frozen shoulder."
+    },
+    {
+      "id": "E04",
+      "name": "Shoulder medial rotation",
+      "source_label": "Medial Rotation",
+      "body_regions": [
+        "shoulder"
+      ],
+      "joint_movements": [
+        "shoulder internal rotation"
+      ],
+      "activity_limitation_targets": [
+        "rotating the arm inward",
+        "reaching behind the back"
+      ],
+      "source_problem_types": [
+        "frozen shoulder"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups this exercise under frozen shoulder."
+    },
+    {
+      "id": "E05",
+      "name": "Shoulder circumduction",
+      "source_label": "Circumduction",
+      "body_regions": [
+        "shoulder"
+      ],
+      "joint_movements": [
+        "combined circular shoulder motion"
+      ],
+      "activity_limitation_targets": [
+        "multi-directional reaching",
+        "moving the arm through a broad arc"
+      ],
+      "source_problem_types": [
+        "frozen shoulder"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups this exercise under frozen shoulder."
+    },
+    {
+      "id": "E06",
+      "name": "Wrist extension",
+      "source_label": "Wrist Extension",
+      "body_regions": [
+        "wrist"
+      ],
+      "joint_movements": [
+        "wrist extension"
+      ],
+      "activity_limitation_targets": [
+        "bending the wrist backward",
+        "tasks requiring wrist extension"
+      ],
+      "source_problem_types": [
+        "carpal tunnel syndrome"
+      ],
+      "target_basis": "The source associates this exercise with carpal tunnel syndrome; task links describe movement demands only and do not claim treatment efficacy."
+    },
+    {
+      "id": "E07",
+      "name": "Hip joint flexion",
+      "source_label": "Hip Joint Flexion",
+      "body_regions": [
+        "hip"
+      ],
+      "joint_movements": [
+        "hip flexion"
+      ],
+      "activity_limitation_targets": [
+        "lifting the thigh",
+        "stepping up",
+        "bringing the foot toward the body for dressing"
+      ],
+      "source_problem_types": [
+        "hip joint problem",
+        "adhesive capsulitis of hip joint"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups it under hip joint problems."
+    },
+    {
+      "id": "E08",
+      "name": "Lumbar flexion",
+      "source_label": "Lumber Flexion",
+      "body_regions": [
+        "lumbar spine",
+        "lower back"
+      ],
+      "joint_movements": [
+        "trunk/lumbar flexion"
+      ],
+      "activity_limitation_targets": [
+        "bending forward",
+        "reaching toward floor level"
+      ],
+      "source_problem_types": [
+        "low back pain",
+        "lumbar spondylosis"
+      ],
+      "target_basis": "The source labels this exercise \"Lumber Flexion\" and groups it with low back pain and lumbar spondylosis; canonical display name corrected to Lumbar."
+    },
+    {
+      "id": "E09",
+      "name": "Back extension",
+      "source_label": "Back Extension",
+      "body_regions": [
+        "lumbar spine",
+        "lower back"
+      ],
+      "joint_movements": [
+        "trunk/lumbar extension"
+      ],
+      "activity_limitation_targets": [
+        "straightening the trunk from a flexed position",
+        "maintaining an upright trunk posture"
+      ],
+      "source_problem_types": [
+        "low back pain",
+        "lumbar spondylosis"
+      ],
+      "target_basis": "Movement-level functional mapping inferred from the exercise motion; the MobiPhysio paper groups it with low back pain and lumbar spondylosis."
+    }
+  ]
+}

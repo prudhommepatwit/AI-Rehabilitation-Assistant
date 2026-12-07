@@ -1,0 +1,3770 @@
+{
+  "source_split": "validation",
+  "sampling": "Fresh simple random sample of 300 MedDialog validation rows excluding all existing meddialog*.json annotation samples; seed 20261103. AI-assisted, single-annotator labels for development only; not independent adjudication.",
+  "source_rows_are_zero_based": true,
+  "facts_are_unique_per_message": true,
+  "rows": [
+    {
+      "row_index": 2954,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 4739,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "throat",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5353,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5384,
+      "facts": []
+    },
+    {
+      "row_index": 6405,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "tooth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 20436,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 20292,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "exercise",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 4410,
+      "facts": []
+    },
+    {
+      "row_index": 1808,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "vomiting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "stiffness",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "stiffness",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17437,
+      "facts": []
+    },
+    {
+      "row_index": 8379,
+      "facts": []
+    },
+    {
+      "row_index": 17468,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24388,
+      "facts": []
+    },
+    {
+      "row_index": 22449,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23172,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "testicle",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16766,
+      "facts": []
+    },
+    {
+      "row_index": 3780,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5886,
+      "facts": []
+    },
+    {
+      "row_index": 14937,
+      "facts": []
+    },
+    {
+      "row_index": 25070,
+      "facts": []
+    },
+    {
+      "row_index": 6245,
+      "facts": []
+    },
+    {
+      "row_index": 10724,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "vomiting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 21223,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "wrist",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "finger",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "arm",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "wrist",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16526,
+      "facts": []
+    },
+    {
+      "row_index": 5914,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10313,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10590,
+      "facts": []
+    },
+    {
+      "row_index": 15005,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "rib",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 24456,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "throat",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "ear",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11212,
+      "facts": []
+    },
+    {
+      "row_index": 14960,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 6766,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 8007,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17423,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 3876,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 980,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2442,
+      "facts": []
+    },
+    {
+      "row_index": 10278,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 7191,
+      "facts": []
+    },
+    {
+      "row_index": 17240,
+      "facts": []
+    },
+    {
+      "row_index": 15922,
+      "facts": []
+    },
+    {
+      "row_index": 7482,
+      "facts": []
+    },
+    {
+      "row_index": 3743,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 13139,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 12029,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "whole body",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 1329,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "uncertain",
+          "body_site": "jaw",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2809,
+      "facts": []
+    },
+    {
+      "row_index": 15997,
+      "facts": []
+    },
+    {
+      "row_index": 4271,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 6457,
+      "facts": []
+    },
+    {
+      "row_index": 19387,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 9349,
+      "facts": []
+    },
+    {
+      "row_index": 8658,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "wheezing",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 1531,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 19039,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 3591,
+      "facts": []
+    },
+    {
+      "row_index": 11190,
+      "facts": []
+    },
+    {
+      "row_index": 6944,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "thigh",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "stairs",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 14356,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24924,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "exercise",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 7623,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "hip",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "bending",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sitting",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24781,
+      "facts": [
+        {
+          "type": "function_limitation",
+          "value": "running",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 15787,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "wrist",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 578,
+      "facts": []
+    },
+    {
+      "row_index": 21369,
+      "facts": []
+    },
+    {
+      "row_index": 19538,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16305,
+      "facts": []
+    },
+    {
+      "row_index": 5479,
+      "facts": []
+    },
+    {
+      "row_index": 24157,
+      "facts": []
+    },
+    {
+      "row_index": 1309,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "rib",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 4435,
+      "facts": []
+    },
+    {
+      "row_index": 16656,
+      "facts": []
+    },
+    {
+      "row_index": 3563,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "upper back",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "stiffness",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 23216,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "arm",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 13344,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 3603,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "calf",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "thigh",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 22725,
+      "facts": []
+    },
+    {
+      "row_index": 17294,
+      "facts": []
+    },
+    {
+      "row_index": 3433,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 19922,
+      "facts": []
+    },
+    {
+      "row_index": 11552,
+      "facts": []
+    },
+    {
+      "row_index": 21344,
+      "facts": []
+    },
+    {
+      "row_index": 4147,
+      "facts": []
+    },
+    {
+      "row_index": 5830,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 21551,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10886,
+      "facts": []
+    },
+    {
+      "row_index": 1905,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "tooth",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 1882,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 7118,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5832,
+      "facts": []
+    },
+    {
+      "row_index": 16918,
+      "facts": []
+    },
+    {
+      "row_index": 14076,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 1740,
+      "facts": []
+    },
+    {
+      "row_index": 11721,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "elbow",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "uncertain",
+          "body_site": "arm",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 8255,
+      "facts": []
+    },
+    {
+      "row_index": 19472,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 7400,
+      "facts": []
+    },
+    {
+      "row_index": 20819,
+      "facts": []
+    },
+    {
+      "row_index": 23325,
+      "facts": []
+    },
+    {
+      "row_index": 24242,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10635,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 18678,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "rib",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 14748,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23537,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16300,
+      "facts": []
+    },
+    {
+      "row_index": 19105,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11616,
+      "facts": []
+    },
+    {
+      "row_index": 13690,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 8106,
+      "facts": []
+    },
+    {
+      "row_index": 15807,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 2318,
+      "facts": []
+    },
+    {
+      "row_index": 22191,
+      "facts": []
+    },
+    {
+      "row_index": 21392,
+      "facts": []
+    },
+    {
+      "row_index": 17699,
+      "facts": [
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "standing",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 3148,
+      "facts": []
+    },
+    {
+      "row_index": 4029,
+      "facts": []
+    },
+    {
+      "row_index": 24594,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23872,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "stomach",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17666,
+      "facts": []
+    },
+    {
+      "row_index": 19558,
+      "facts": []
+    },
+    {
+      "row_index": 9921,
+      "facts": []
+    },
+    {
+      "row_index": 12956,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "vomiting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 22574,
+      "facts": []
+    },
+    {
+      "row_index": 1918,
+      "facts": []
+    },
+    {
+      "row_index": 10649,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11963,
+      "facts": []
+    },
+    {
+      "row_index": 12124,
+      "facts": []
+    },
+    {
+      "row_index": 17774,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "whole body",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 18769,
+      "facts": []
+    },
+    {
+      "row_index": 9305,
+      "facts": []
+    },
+    {
+      "row_index": 20500,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 18294,
+      "facts": []
+    },
+    {
+      "row_index": 24803,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10957,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16292,
+      "facts": []
+    },
+    {
+      "row_index": 3934,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sitting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "standing",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 9079,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17196,
+      "facts": []
+    },
+    {
+      "row_index": 9075,
+      "facts": []
+    },
+    {
+      "row_index": 4429,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 0,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sitting",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11533,
+      "facts": []
+    },
+    {
+      "row_index": 22740,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "testicle",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24769,
+      "facts": []
+    },
+    {
+      "row_index": 11590,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "testicle",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17544,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11420,
+      "facts": []
+    },
+    {
+      "row_index": 7923,
+      "facts": []
+    },
+    {
+      "row_index": 5655,
+      "facts": []
+    },
+    {
+      "row_index": 9047,
+      "facts": []
+    },
+    {
+      "row_index": 22155,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5701,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 20929,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "testicle",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "hip",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11209,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "testicle",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 13451,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "testicle",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 14826,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "whole body",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 1107,
+      "facts": []
+    },
+    {
+      "row_index": 22421,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 6327,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 64,
+      "facts": []
+    },
+    {
+      "row_index": 13484,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 6466,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "tooth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16535,
+      "facts": []
+    },
+    {
+      "row_index": 14610,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5791,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "arm",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "tongue",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 25013,
+      "facts": []
+    },
+    {
+      "row_index": 11979,
+      "facts": []
+    },
+    {
+      "row_index": 20264,
+      "facts": []
+    },
+    {
+      "row_index": 1517,
+      "facts": []
+    },
+    {
+      "row_index": 16081,
+      "facts": []
+    },
+    {
+      "row_index": 7547,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "tooth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 14184,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "vomiting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2542,
+      "facts": []
+    },
+    {
+      "row_index": 22524,
+      "facts": []
+    },
+    {
+      "row_index": 18706,
+      "facts": []
+    },
+    {
+      "row_index": 13351,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "standing",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 6469,
+      "facts": []
+    },
+    {
+      "row_index": 12863,
+      "facts": []
+    },
+    {
+      "row_index": 12668,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "vomiting",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 20184,
+      "facts": []
+    },
+    {
+      "row_index": 3099,
+      "facts": []
+    },
+    {
+      "row_index": 19637,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23428,
+      "facts": []
+    },
+    {
+      "row_index": 18023,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "right"
+        },
+        {
+          "type": "function_limitation",
+          "value": "lifting",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "right"
+        },
+        {
+          "type": "function_limitation",
+          "value": "sitting",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "right"
+        },
+        {
+          "type": "function_limitation",
+          "value": "bending",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "hip",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "leg",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 12669,
+      "facts": []
+    },
+    {
+      "row_index": 21483,
+      "facts": []
+    },
+    {
+      "row_index": 14396,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5468,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 3691,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 18433,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "whole body",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2160,
+      "facts": []
+    },
+    {
+      "row_index": 16998,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "hip",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23611,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "throat",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "throat",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 24115,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16425,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "hip",
+          "affected_side": "right"
+        },
+        {
+          "type": "function_limitation",
+          "value": "sitting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 3986,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "standing",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 9662,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "scrotum",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17277,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5206,
+      "facts": []
+    },
+    {
+      "row_index": 13345,
+      "facts": []
+    },
+    {
+      "row_index": 16050,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 15828,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "throat",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 16816,
+      "facts": []
+    },
+    {
+      "row_index": 2012,
+      "facts": []
+    },
+    {
+      "row_index": 9680,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "groin",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "groin",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "groin",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 20823,
+      "facts": []
+    },
+    {
+      "row_index": 24991,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 19035,
+      "facts": []
+    },
+    {
+      "row_index": 18541,
+      "facts": []
+    },
+    {
+      "row_index": 2259,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 8244,
+      "facts": []
+    },
+    {
+      "row_index": 14596,
+      "facts": []
+    },
+    {
+      "row_index": 9369,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 9828,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 14021,
+      "facts": []
+    },
+    {
+      "row_index": 17802,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "testicle",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 1944,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24167,
+      "facts": []
+    },
+    {
+      "row_index": 3975,
+      "facts": []
+    },
+    {
+      "row_index": 554,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "jaw",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24567,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2001,
+      "facts": []
+    },
+    {
+      "row_index": 17621,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 15241,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 18575,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5945,
+      "facts": []
+    },
+    {
+      "row_index": 22006,
+      "facts": []
+    },
+    {
+      "row_index": 3823,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 19939,
+      "facts": []
+    },
+    {
+      "row_index": 10166,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 4734,
+      "facts": []
+    },
+    {
+      "row_index": 11805,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11512,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "knee",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 18578,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "stiffness",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11014,
+      "facts": []
+    },
+    {
+      "row_index": 2418,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "cough",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2947,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2817,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 7938,
+      "facts": []
+    },
+    {
+      "row_index": 14432,
+      "facts": []
+    },
+    {
+      "row_index": 14652,
+      "facts": []
+    },
+    {
+      "row_index": 3605,
+      "facts": []
+    },
+    {
+      "row_index": 17130,
+      "facts": []
+    },
+    {
+      "row_index": 20696,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "whole body",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 601,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "numbness",
+          "status": "present",
+          "body_site": "tongue",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 14718,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11498,
+      "facts": []
+    },
+    {
+      "row_index": 20603,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 18811,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10492,
+      "facts": []
+    },
+    {
+      "row_index": 23056,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23922,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "sleeping",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 14324,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "jaw",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 6037,
+      "facts": []
+    },
+    {
+      "row_index": 12275,
+      "facts": []
+    },
+    {
+      "row_index": 24811,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 24729,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 21478,
+      "facts": []
+    },
+    {
+      "row_index": 7364,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 16066,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "whole body",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 19454,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "tongue",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11602,
+      "facts": []
+    },
+    {
+      "row_index": 16943,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "arm",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 24533,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "left"
+        },
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 2754,
+      "facts": []
+    },
+    {
+      "row_index": 16350,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "chest",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "jaw",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "burning",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "shoulder",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 10778,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "lower back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": "arm",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "weakness",
+          "status": "present",
+          "body_site": "hand",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5374,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 8580,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "ankle",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "ankle",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "stiffness",
+          "status": "present",
+          "body_site": "ankle",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": "ankle",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23544,
+      "facts": []
+    },
+    {
+      "row_index": 14457,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "left"
+        },
+        {
+          "type": "symptom",
+          "value": "tingling",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": "left"
+        }
+      ]
+    },
+    {
+      "row_index": 16083,
+      "facts": []
+    },
+    {
+      "row_index": 18584,
+      "facts": []
+    },
+    {
+      "row_index": 7275,
+      "facts": []
+    },
+    {
+      "row_index": 14125,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "vomiting",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 14142,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "back",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "rib",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 19523,
+      "facts": []
+    },
+    {
+      "row_index": 23888,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "stiffness",
+          "status": "present",
+          "body_site": "neck",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 22406,
+      "facts": []
+    },
+    {
+      "row_index": 17719,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 429,
+      "facts": []
+    },
+    {
+      "row_index": 18015,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "standing",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 11799,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "elbow",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "arm",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 8798,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "abdomen",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 15283,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "throat",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 6372,
+      "facts": []
+    },
+    {
+      "row_index": 22898,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 23781,
+      "facts": []
+    },
+    {
+      "row_index": 22748,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "mouth",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 5652,
+      "facts": []
+    },
+    {
+      "row_index": 18647,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17074,
+      "facts": [
+        {
+          "type": "function_limitation",
+          "value": "walking",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": "right"
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "absent",
+          "body_site": "leg",
+          "affected_side": "right"
+        }
+      ]
+    },
+    {
+      "row_index": 2625,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "function_limitation",
+          "value": "urination",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 20983,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 18544,
+      "facts": []
+    },
+    {
+      "row_index": 23515,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 22736,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "rib",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 17282,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "foot",
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 2447,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "breathlessness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "pain",
+          "status": "present",
+          "body_site": "head",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "dizziness",
+          "status": "present",
+          "body_site": null,
+          "affected_side": null
+        }
+      ]
+    },
+    {
+      "row_index": 10891,
+      "facts": [
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "face",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "ear",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "stomach",
+          "affected_side": null
+        },
+        {
+          "type": "symptom",
+          "value": "swelling",
+          "status": "present",
+          "body_site": "leg",
+          "affected_side": null
+        }
+      ]
+    }
+  ]
+}

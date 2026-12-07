@@ -1,0 +1,69 @@
+{
+  "source_split": "validation",
+  "sampling": "100-message simple random sample of MedDialog validation rows selected in two seeded draws (20261020, 20261021), excluding 4 previously inspected validation rows; messages manually labeled for in-scope symptoms and function limitations.",
+  "sample_messages": 100,
+  "population_split_messages": 25174,
+  "scope": "Manually labeled in-scope symptom and function-limitation facts in the existing random validation sample. Estimates are provisional because this 100-row sample has been used during development and annotation coverage is incomplete for later lexicon expansions.",
+  "estimates": {
+    "symptom": {
+      "messages_with_present_fact": 54,
+      "message_prevalence": 0.54,
+      "wilson_95_ci": [
+        0.4426,
+        0.6344
+      ],
+      "labeled_facts": 110,
+      "status_counts": {
+        "present": 99,
+        "absent": 10,
+        "uncertain": 1
+      }
+    },
+    "function_limitation": {
+      "messages_with_present_fact": 5,
+      "message_prevalence": 0.05,
+      "wilson_95_ci": [
+        0.0215,
+        0.1118
+      ],
+      "labeled_facts": 7,
+      "status_counts": {
+        "present": 7,
+        "absent": 0,
+        "uncertain": 0
+      }
+    }
+  },
+  "precision_recall_gate": {
+    "fresh_holdout_messages": 50,
+    "gold_facts": 63,
+    "TP": 45,
+    "FP": 10,
+    "FN": 18,
+    "precision": 0.8182,
+    "recall": 0.7143,
+    "f1": 0.763,
+    "message_bootstrap_95_ci": {
+      "precision": [
+        0.682,
+        0.935
+      ],
+      "recall": [
+        0.593,
+        0.83
+      ],
+      "f1": [
+        0.642,
+        0.865
+      ]
+    },
+    "function_limitation": {
+      "TP": 2,
+      "FP": 0,
+      "FN": 3,
+      "precision": 1.0,
+      "recall": 0.4,
+      "gold_facts": 5
+    }
+  }
+}

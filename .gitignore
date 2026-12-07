@@ -1,0 +1,15 @@
+.venv/
+**/__pycache__/
+*.py[cod]
+
+# Source data stays local; publish only documented samples.
+data/MedDialogs/train.json
+data/MedDialogs/validation.json
+data/REHAB24-6/**
+!data/REHAB24-6/README.md
+!data/REHAB24-6/sample/
+!data/REHAB24-6/sample/**
+data/MIMIC-III/**
+!data/MIMIC-III/README.md
+!data/MIMIC-III/mimic3_schema_sample.csv
+data/MobiPhysio/**/*.mp4

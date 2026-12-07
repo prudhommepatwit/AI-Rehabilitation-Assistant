@@ -1,0 +1,54 @@
+{
+  "source_split": "validation",
+  "sample_n": 300,
+  "sampling": "Fresh simple random sample of 300 MedDialog validation rows excluding all existing meddialog*.json annotation samples; seed 20261103. AI-assisted, single-annotator labels for development only; not independent adjudication.",
+  "annotation_status": "AI-assisted single annotator; provisional development labels, not independently adjudicated or suitable as acceptance gold without review.",
+  "messages_with_present_symptom": 156,
+  "messages_with_present_function_limitation": 25,
+  "population_estimates": {
+    "symptoms": {
+      "prevalence": 0.52,
+      "wilson_95_ci": [
+        0.4636,
+        0.5759
+      ],
+      "numerator": 156,
+      "denominator": 300
+    },
+    "function_limitations": {
+      "prevalence": 0.0833,
+      "wilson_95_ci": [
+        0.0571,
+        0.1201
+      ],
+      "numerator": 25,
+      "denominator": 300
+    }
+  },
+  "model_development_score": {
+    "TP": 156,
+    "FP": 119,
+    "FN": 186,
+    "precision": 0.567,
+    "recall": 0.456,
+    "f1": 0.506,
+    "precision_recall_ci95_message_bootstrap": {
+      "precision": [
+        0.5,
+        0.63
+      ],
+      "recall": [
+        0.394,
+        0.518
+      ]
+    },
+    "function_limitation": {
+      "TP": 12,
+      "FP": 13,
+      "FN": 22,
+      "precision": 0.48,
+      "recall": 0.353,
+      "f1": 0.407
+    }
+  }
+}
